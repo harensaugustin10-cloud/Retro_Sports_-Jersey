@@ -1,1 +1,1556 @@
-Lion Soccer Store - Google Gemini 
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retro Sports Jersey — Wear Your Passion. Play With Heritage.</title>
+  <meta name="description" content="Retro Sports Jersey offers classic throwback jerseys, authentic national and club heritage kits, and custom player personalization." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#0B1830',
+              navyLight: '#15294D',
+              gold: '#D4AF37',
+              goldHover: '#B89427',
+              white: '#FFFFFF',
+              black: '#000000',
+              gray: '#F5F7FA'
+            }
+          },
+          fontFamily: {
+            display: ['Oswald', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #000000;
+      background-color: #FFFFFF;
+    }
+    .font-display {
+      font-family: 'Oswald', sans-serif;
+    }
+    .jersey-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .jersey-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 34px -10px rgba(11, 24, 48, 0.16);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-gold selection:text-brand-navy">
+
+  <!-- TOP PROMO ANNOUNCEMENT BAR -->
+  <div class="bg-brand-navy text-brand-white text-xs sm:text-sm py-2.5 px-4 text-center border-b border-brand-gold/30">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2">
+      <span class="inline-flex items-center gap-1.5 font-semibold text-brand-gold">
+        <i class="fa-solid fa-tag" aria-hidden="true"></i>
+        <span>20% OFF YOUR FIRST ORDER</span>
+      </span>
+      <span>Use code <strong class="bg-brand-gold text-brand-navy px-2 py-0.5 rounded font-bold tracking-wider">RETRO20</strong> • Free Shipping on orders over $75!</span>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER & NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-brand-navy/95 backdrop-blur-md text-brand-white border-b border-white/10 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3.5 flex items-center justify-between gap-4">
+      <!-- Brand Logo -->
+      <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-10 h-10 rounded-xl bg-brand-gold text-brand-navy flex items-center justify-center font-display font-bold text-xl shadow-md group-hover:scale-105 transition">
+          RSJ
+        </div>
+        <div>
+          <span class="font-display text-xl sm:text-2xl font-bold tracking-wide uppercase block leading-none">
+            Retro Sports <span class="text-brand-gold">Jersey</span>
+          </span>
+          <span class="text-[11px] text-gray-300 tracking-widest uppercase">Heritage Athletic Wear</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold" aria-label="Primary Navigation">
+        <a href="#catalog" class="hover:text-brand-gold transition">Shop Jerseys</a>
+        <a href="#benefits" class="hover:text-brand-gold transition">Why Retro</a>
+        <a href="#faq" class="hover:text-brand-gold transition">FAQs</a>
+        <a href="#contact" class="hover:text-brand-gold transition">Contact</a>
+      </nav>
+
+      <!-- Actions: Language + Cart -->
+      <div class="flex items-center gap-3">
+        <button
+          id="lang-toggle"
+          onclick="toggleLanguage()"
+          class="text-xs font-bold px-3 py-1.5 rounded-lg border border-white/25 hover:border-brand-gold hover:text-brand-gold transition cursor-pointer"
+          aria-label="Switch Language"
+        >
+          EN / ES
+        </button>
+
+        <button
+          onclick="toggleCartDrawer(true)"
+          class="relative bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold px-4 py-2 rounded-xl flex items-center gap-2 shadow-md transition cursor-pointer"
+          aria-label="Open Shopping Cart"
+        >
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="hidden sm:inline text-sm">Cart</span>
+          <span id="cart-badge" class="bg-brand-navy text-brand-white text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="relative bg-brand-navy text-brand-white overflow-hidden">
+      <div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(#D4AF37 1px, transparent 1px); background-size: 26px 26px;"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Hero Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-white/10 border border-brand-gold/40 rounded-full px-4 py-1.5 text-xs font-bold tracking-wider uppercase text-brand-gold">
+            <i class="fa-solid fa-trophy" aria-hidden="true"></i>
+            <span id="hero-kicker">Iconic Throwback Kits & Custom Jerseys</span>
+          </div>
+
+          <h1 id="hero-title" class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold uppercase leading-[1.08] tracking-tight">
+            Wear Your Passion. <span class="text-brand-gold block">Play With Heritage.</span>
+          </h1>
+
+          <p id="hero-subtitle" class="text-gray-200 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Discover heavyweight breathable retro jerseys for kids, adults, and teams. Customize any throwback shirt with stitched-style player names and numbers—and save 20% on your first order with <strong class="text-brand-gold">RETRO20</strong>.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#catalog" class="bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold px-7 py-3.5 rounded-xl shadow-lg transition inline-flex items-center gap-2">
+              <span>Shop Retro Collection</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <button onclick="openPersonalizeModal(3)" class="border-2 border-white/30 hover:border-brand-gold hover:text-brand-gold text-white font-bold px-6 py-3.5 rounded-xl transition cursor-pointer">
+              Customize a Jersey
+            </button>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 pt-4 border-t border-white/15 max-w-lg text-xs sm:text-sm">
+            <div>
+              <span class="block font-display text-xl font-bold text-brand-gold">Youth–3XL</span>
+              <span class="text-gray-300">Full Family Sizing</span>
+            </div>
+            <div>
+              <span class="block font-display text-xl font-bold text-brand-gold">Custom #</span>
+              <span class="text-gray-300">Name & Number Print</span>
+            </div>
+            <div>
+              <span class="block font-display text-xl font-bold text-brand-gold">$75+</span>
+              <span class="text-gray-300">Free Shipping</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Jersey Showcase -->
+        <div class="lg:col-span-5">
+          <div class="bg-brand-navyLight/90 border border-brand-gold/30 rounded-3xl p-6 shadow-2xl">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Featured Throwback Edition</span>
+              <span class="text-xs bg-brand-gold text-brand-navy font-bold px-2.5 py-0.5 rounded-full">$44.99</span>
+            </div>
+            <div id="hero-jersey-preview" class="w-full h-72 rounded-2xl bg-gradient-to-b from-slate-100 to-slate-200 flex items-center justify-center overflow-hidden p-4">
+              <!-- Rendered dynamically on load -->
+            </div>
+            <div class="mt-4 flex items-center justify-between gap-3">
+              <div>
+                <h2 class="font-display text-xl font-bold uppercase text-white">Personalized Retro Jersey</h2>
+                <p class="text-xs text-gray-300">Custom Name & Squad Number • Breathable Mesh</p>
+              </div>
+              <button onclick="openPersonalizeModal(3)" class="bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-xs px-4 py-2.5 rounded-xl cursor-pointer whitespace-nowrap">
+                Personalize Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT CATALOG SECTION -->
+    <section id="catalog" class="py-16 bg-brand-gray">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-navy bg-brand-gold/30 px-3 py-1 rounded-full">Official Store Catalog</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-navy uppercase mt-2">Retro Sports Jersey Collection</h2>
+            <p class="text-gray-600 text-sm sm:text-base mt-1">Select jersey colors, switch between Front & Back views, or customize with your own name and number.</p>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Jersey Categories">
+            <button onclick="filterCatalog('all')" data-filter="all" class="filter-btn bg-brand-navy text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl cursor-pointer transition">
+              All Jerseys (9)
+            </button>
+            <button onclick="filterCatalog('classic')" data-filter="classic" class="filter-btn bg-white text-brand-navy border border-gray-300 hover:border-brand-navy font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl cursor-pointer transition">
+              Core & Custom
+            </button>
+            <button onclick="filterCatalog('teams')" data-filter="teams" class="filter-btn bg-white text-brand-navy border border-gray-300 hover:border-brand-navy font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl cursor-pointer transition">
+              Teams & Nations
+            </button>
+            <button onclick="filterCatalog('kids')" data-filter="kids" class="filter-btn bg-white text-brand-navy border border-gray-300 hover:border-brand-navy font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl cursor-pointer transition">
+              Youth / Kids
+            </button>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- Populated dynamically via renderProducts() -->
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS SECTION -->
+    <section id="benefits" class="py-16 bg-white border-t border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-navy uppercase">Built for Comfort, Crafted for Heritage</h2>
+          <p class="text-gray-600 mt-2 text-sm sm:text-base">Every Retro Sports Jersey blends classic stadium aesthetics with modern lightweight athletic fabrics.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="p-6 rounded-2xl bg-brand-gray border border-gray-200">
+            <div class="w-12 h-12 rounded-xl bg-brand-navy text-brand-gold flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-shirt" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-navy uppercase">Breathable Vintage Mesh</h3>
+            <p class="text-sm text-gray-600 mt-2">Moisture-wicking interlock polyester keeps you cool on the pitch or in the stands.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-brand-gray border border-gray-200">
+            <div class="w-12 h-12 rounded-xl bg-brand-navy text-brand-gold flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-navy uppercase">Custom Name & Number</h3>
+            <p class="text-sm text-gray-600 mt-2">Personalize any jersey with durable heat-pressed athletic lettering in seconds.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-brand-gray border border-gray-200">
+            <div class="w-12 h-12 rounded-xl bg-brand-navy text-brand-gold flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-users" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-navy uppercase">Kids, Adults & Teams</h3>
+            <p class="text-sm text-gray-600 mt-2">Consistent sizing from Youth Small through Adult 3XL for families, fans, and clubs.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-brand-gray border border-gray-200">
+            <div class="w-12 h-12 rounded-xl bg-brand-navy text-brand-gold flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-tags" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold text-brand-navy uppercase">Honest Direct Pricing</h3>
+            <p class="text-sm text-gray-600 mt-2">Starting at $24.99 with 20% off your first order using code <strong>RETRO20</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMO CALLOUT BANNER -->
+    <section class="bg-brand-navy text-white py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl bg-gradient-to-r from-brand-navyLight to-brand-navy border border-brand-gold/40 p-7 sm:p-10 flex flex-col lg:flex-row items-center justify-between gap-6">
+          <div class="space-y-2 text-center lg:text-left">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-gold">First-Time Customer Offer</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase">Take 20% Off With Code <span class="text-brand-gold">RETRO20</span></h2>
+            <p class="text-sm text-gray-300">Plus automatic Free Standard Shipping when your post-discount order totals $75 or more.</p>
+          </div>
+          <div class="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto">
+            <button onclick="applyPromoAndOpenCart()" class="w-full sm:w-auto bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold px-7 py-3.5 rounded-xl shadow-md transition cursor-pointer whitespace-nowrap">
+              Apply RETRO20 to Cart
+            </button>
+            <button onclick="copyPromoCode()" class="w-full sm:w-auto border border-white/30 hover:bg-white/10 text-white font-semibold px-6 py-3.5 rounded-xl transition cursor-pointer whitespace-nowrap">
+              <i class="fa-regular fa-copy mr-1.5" aria-hidden="true"></i> Copy Code
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECURITY & BUYER TRUST BADGES -->
+    <section class="py-8 bg-white border-b border-gray-200" aria-label="Security and Trust Guarantees">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center sm:text-left">
+          <div class="flex items-center justify-center sm:justify-start gap-3 p-3 rounded-xl bg-brand-gray border border-gray-200">
+            <i class="fa-solid fa-lock text-xl text-brand-navy" aria-hidden="true"></i>
+            <div>
+              <p class="text-xs font-bold text-brand-navy uppercase">256-Bit SSL / TLS Ready</p>
+              <p class="text-[11px] text-gray-600">Encrypted HTTPS checkout & form protection</p>
+            </div>
+          </div>
+          <div class="flex items-center justify-center sm:justify-start gap-3 p-3 rounded-xl bg-brand-gray border border-gray-200">
+            <i class="fa-solid fa-shield-halved text-xl text-brand-navy" aria-hidden="true"></i>
+            <div>
+              <p class="text-xs font-bold text-brand-navy uppercase">PCI-DSS Compliant Flow</p>
+              <p class="text-[11px] text-gray-600">Stripe & PayPal hosted tokenization ready</p>
+            </div>
+          </div>
+          <div class="flex items-center justify-center sm:justify-start gap-3 p-3 rounded-xl bg-brand-gray border border-gray-200">
+            <i class="fa-solid fa-user-shield text-xl text-brand-navy" aria-hidden="true"></i>
+            <div>
+              <p class="text-xs font-bold text-brand-navy uppercase">XSS & Bot Protected</p>
+              <p class="text-[11px] text-gray-600">Sanitized inputs & anti-spam verification</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="py-16 bg-brand-gray">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-navy uppercase">Frequently Asked Questions</h2>
+          <p class="text-gray-600 mt-2 text-sm sm:text-base">Everything you need to know about sizing, personalization, and shipping.</p>
+        </div>
+
+        <div class="space-y-4">
+          <details class="group bg-white rounded-2xl border border-gray-200 p-5 shadow-xs" open>
+            <summary class="font-bold text-brand-navy cursor-pointer flex items-center justify-between">
+              <span>How do your retro jerseys fit?</span>
+              <i class="fa-solid fa-chevron-down text-xs text-brand-gold group-open:rotate-180 transition" aria-hidden="true"></i>
+            </summary>
+            <p class="text-sm text-gray-600 mt-3 leading-relaxed">Our retro jerseys feature a classic athletic cut with slightly relaxed sleeves true to 1990s heritage kits. Order your standard size for a regular athletic fit, or size up one size for an oversized streetwear look.</p>
+          </details>
+
+          <details class="group bg-white rounded-2xl border border-gray-200 p-5 shadow-xs">
+            <summary class="font-bold text-brand-navy cursor-pointer flex items-center justify-between">
+              <span>How does jersey personalization work?</span>
+              <i class="fa-solid fa-chevron-down text-xs text-brand-gold group-open:rotate-180 transition" aria-hidden="true"></i>
+            </summary>
+            <p class="text-sm text-gray-600 mt-3 leading-relaxed">Click "Customize" on any jersey card to choose your jersey color, size, custom back nameplate (up to 14 characters), and squad number (0–99) with a live preview before adding to your cart.</p>
+          </details>
+
+          <details class="group bg-white rounded-2xl border border-gray-200 p-5 shadow-xs">
+            <summary class="font-bold text-brand-navy cursor-pointer flex items-center justify-between">
+              <span>How do the RETRO20 discount and Free Shipping work?</span>
+              <i class="fa-solid fa-chevron-down text-xs text-brand-gold group-open:rotate-180 transition" aria-hidden="true"></i>
+            </summary>
+            <p class="text-sm text-gray-600 mt-3 leading-relaxed">Enter code <strong>RETRO20</strong> in your shopping cart to receive 20% off your subtotal. Standard shipping is $6.99, and becomes completely FREE whenever your post-discount subtotal is $75.00 or higher.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-16 bg-white border-t border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 space-y-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-navy bg-brand-gold/30 px-3 py-1 rounded-full">Customer & Team Support</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-navy uppercase">Need Sizing Help or Custom Team Kits?</h2>
+            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">Have a question about throwback editions, youth sizing, or outfitting your local squad? Send our support team a message below.</p>
+            <div class="space-y-3 text-sm text-brand-navy font-medium pt-2">
+              <p class="flex items-center gap-3"><i class="fa-solid fa-envelope text-brand-gold" aria-hidden="true"></i> contact@retrosportsjersey.example</p>
+              <p class="flex items-center gap-3"><i class="fa-solid fa-clock text-brand-gold" aria-hidden="true"></i> Mon–Fri, 9:00 AM – 6:00 PM EST</p>
+            </div>
+          </div>
+
+          <!-- Validated Contact Form -->
+          <div class="lg:col-span-7">
+            <form id="contact-form" onsubmit="handleContactSubmit(event)" novalidate class="bg-brand-gray p-6 sm:p-8 rounded-2xl border border-gray-200 shadow-sm space-y-5">
+              <!-- Anti-Spam Honeypot Field -->
+              <div class="hidden" aria-hidden="true">
+                <label for="contact-website">Leave this field blank</label>
+                <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="contact-name" class="block text-sm font-bold text-brand-navy mb-1.5">Full Name <span class="text-red-600">*</span></label>
+                  <input type="text" id="contact-name" name="name" maxlength="80" required placeholder="Alex Rivera" class="w-full px-4 py-3 rounded-xl border border-gray-300 bg-white text-brand-black focus:border-brand-navy">
+                  <p id="err-name" class="hidden text-xs text-red-600 mt-1 font-medium">Please enter your name.</p>
+                </div>
+                <div>
+                  <label for="contact-email" class="block text-sm font-bold text-brand-navy mb-1.5">Email Address <span class="text-red-600">*</span></label>
+                  <input type="email" id="contact-email" name="email" maxlength="120" required placeholder="alex@example.com" class="w-full px-4 py-3 rounded-xl border border-gray-300 bg-white text-brand-black focus:border-brand-navy">
+                  <p id="err-email" class="hidden text-xs text-red-600 mt-1 font-medium">Please enter a valid email address.</p>
+                </div>
+              </div>
+
+              <div>
+                <label for="contact-topic" class="block text-sm font-bold text-brand-navy mb-1.5">Inquiry Topic</label>
+                <select id="contact-topic" name="topic" class="w-full px-4 py-3 rounded-xl border border-gray-300 bg-white text-brand-black focus:border-brand-navy">
+                  <option value="sizing">Sizing & Fit Help</option>
+                  <option value="personalization">Retro Jersey Personalization</option>
+                  <option value="team">Team / Club Throwback Order</option>
+                  <option value="other">General Question</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="contact-message" class="block text-sm font-bold text-brand-navy mb-1.5">Message <span class="text-red-600">*</span></label>
+                <textarea id="contact-message" name="message" rows="4" maxlength="1000" required placeholder="How can we help you or your team?" class="w-full px-4 py-3 rounded-xl border border-gray-300 bg-white text-brand-black focus:border-brand-navy"></textarea>
+                <p id="err-message" class="hidden text-xs text-red-600 mt-1 font-medium">Please enter a message (at least 10 characters).</p>
+              </div>
+
+              <!-- Human Anti-Spam Verification Challenge -->
+              <div class="bg-white p-3.5 rounded-xl border border-gray-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <label for="contact-captcha" class="text-xs font-bold text-brand-navy flex items-center gap-2">
+                  <i class="fa-solid fa-shield-check text-green-600" aria-hidden="true"></i>
+                  <span>Security Check: What is <span id="captcha-question" class="underline">4 + 5</span>? <span class="text-red-600">*</span></span>
+                </label>
+                <input type="number" id="contact-captcha" required placeholder="Answer" class="w-full sm:w-28 px-3 py-2 rounded-lg border border-gray-300 text-sm font-bold text-brand-navy">
+              </div>
+              <p id="err-captcha" class="hidden text-xs text-red-600 -mt-3 font-medium">Incorrect security check answer. Please try again.</p>
+
+              <button type="submit" class="w-full sm:w-auto bg-brand-navy hover:bg-brand-navyLight text-brand-white font-bold px-8 py-3.5 rounded-xl shadow-md transition cursor-pointer">
+                Send Secure Message
+              </button>
+
+              <div id="contact-success" role="status" class="hidden p-4 rounded-xl bg-green-50 border border-green-300 text-green-900 text-sm font-medium">
+                <i class="fa-solid fa-circle-check text-green-600 mr-2" aria-hidden="true"></i>
+                Thank you! Your message passed anti-spam & sanitization checks and has been logged. We will reach out shortly.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-brand-navy text-gray-300 pt-14 pb-8 border-t border-brand-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+        <div>
+          <span class="font-display text-2xl font-bold text-white uppercase tracking-wide">Retro Sports <span class="text-brand-gold">Jersey</span></span>
+          <p class="text-sm text-gray-400 mt-3 leading-relaxed">Wear Your Passion. Play With Heritage. Comfortable, customizable throwback sports jerseys for kids, adults, and clubs.</p>
+        </div>
+
+        <div>
+          <h3 class="text-white font-bold uppercase text-sm tracking-wider mb-3">Quick Links</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#catalog" class="hover:text-brand-gold transition">Shop Retro Jerseys</a></li>
+            <li><a href="#benefits" class="hover:text-brand-gold transition">Quality & Benefits</a></li>
+            <li><a href="#faq" class="hover:text-brand-gold transition">Sizing & Shipping FAQs</a></li>
+            <li><a href="#contact" class="hover:text-brand-gold transition">Contact Support</a></li>
+            <li><button type="button" onclick="openLegalModal('privacy')" class="hover:text-brand-gold transition cursor-pointer">Privacy Policy</button></li>
+            <li><button type="button" onclick="openLegalModal('terms')" class="hover:text-brand-gold transition cursor-pointer">Terms of Service</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-white font-bold uppercase text-sm tracking-wider mb-3">Security & Checkout Notice</h3>
+          <p class="text-xs text-gray-400 leading-relaxed">
+            This storefront enforces client-side input sanitization, anti-bot form verification, and server-verified checkout payloads. Configure <code class="text-brand-gold">STORE_CONFIG.checkoutEndpoint</code> with your backend Stripe/PayPal endpoint before accepting live payments.
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+        <p>&copy; 2026 Retro Sports Jersey. All rights reserved.</p>
+        <div class="flex items-center gap-4">
+          <button type="button" onclick="openLegalModal('privacy')" class="hover:text-brand-gold underline cursor-pointer">Privacy Policy</button>
+          <button type="button" onclick="openLegalModal('terms')" class="hover:text-brand-gold underline cursor-pointer">Terms of Service</button>
+          <span>contact@retrosportsjersey.example</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRIVACY POLICY & TERMS OF SERVICE MODAL -->
+  <div id="legal-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-gray-200 relative max-h-[85vh] overflow-y-auto">
+      <button onclick="closeLegalModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 text-brand-navy flex items-center justify-center cursor-pointer" aria-label="Close legal modal">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <span class="text-xs font-bold uppercase tracking-wider text-brand-navy bg-brand-gold/30 px-2.5 py-1 rounded-full">Compliance & Trust</span>
+      <h3 id="legal-modal-title" class="font-display text-2xl font-bold text-brand-navy uppercase mt-2">Privacy Policy</h3>
+      <div id="legal-modal-body" class="mt-4 space-y-3 text-sm text-gray-700 leading-relaxed"></div>
+    </div>
+  </div>
+
+  <!-- PERSONALIZATION MODAL -->
+  <div id="personalize-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-gray-200 relative max-h-[90vh] overflow-y-auto">
+      <button onclick="closePersonalizeModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 text-brand-navy flex items-center justify-center cursor-pointer" aria-label="Close personalization modal">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+
+      <span class="text-xs font-bold uppercase tracking-wider text-brand-navy bg-brand-gold/30 px-2.5 py-1 rounded-full">Jersey Studio</span>
+      <h3 id="modal-title" class="font-display text-2xl sm:text-3xl font-bold text-brand-navy uppercase mt-2">Personalize Retro Jersey</h3>
+      <p id="modal-price-label" class="text-sm font-bold text-gray-600 mt-0.5">$44.99</p>
+
+      <!-- Live Back Preview -->
+      <div class="mt-4 bg-brand-gray rounded-2xl p-4 flex items-center justify-center border border-gray-200">
+        <svg viewBox="0 0 220 220" class="w-44 h-44 drop-shadow-md" aria-label="Live custom jersey back preview">
+          <path id="modal-jersey-fill" d="M65,28 L155,28 L196,64 L174,94 L154,78 L154,195 L66,195 L66,78 L46,94 L24,64 Z" fill="#0B1830" stroke="#D4AF37" stroke-width="3" />
+          <path d="M88,28 Q110,44 132,28" fill="none" stroke="#D4AF37" stroke-width="3" />
+          <text id="preview-name-text" x="110" y="76" text-anchor="middle" fill="#FFFFFF" font-family="Oswald, sans-serif" font-weight="700" font-size="16" letter-spacing="1.5">PLAYER</text>
+          <text id="preview-num-text" x="110" y="145" text-anchor="middle" fill="#D4AF37" font-family="Oswald, sans-serif" font-weight="700" font-size="62">10</text>
+        </svg>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+        <div>
+          <label for="modal-color" class="block text-xs font-bold uppercase text-brand-navy mb-1">Jersey Color</label>
+          <select id="modal-color" onchange="updateModalPreview()" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 text-sm font-semibold text-brand-navy bg-white"></select>
+        </div>
+
+        <div>
+          <label for="modal-size" class="block text-xs font-bold uppercase text-brand-navy mb-1">Select Size</label>
+          <select id="modal-size" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 text-sm font-semibold text-brand-navy bg-white"></select>
+        </div>
+
+        <div>
+          <label for="modal-custom-name" class="block text-xs font-bold uppercase text-brand-navy mb-1">Back Name (Max 14)</label>
+          <input type="text" id="modal-custom-name" maxlength="14" value="PLAYER" oninput="updateModalPreview()" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 text-sm font-bold uppercase text-brand-navy">
+        </div>
+
+        <div>
+          <label for="modal-custom-number" class="block text-xs font-bold uppercase text-brand-navy mb-1">Squad Number (0–99)</label>
+          <input type="number" id="modal-custom-number" min="0" max="99" value="10" oninput="updateModalPreview()" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 text-sm font-bold text-brand-navy">
+        </div>
+      </div>
+
+      <button onclick="confirmCustomAddToCart()" class="mt-6 w-full bg-brand-navy hover:bg-brand-navyLight text-white font-bold py-3.5 rounded-xl shadow-md transition cursor-pointer">
+        Add Personalized Jersey to Cart
+      </button>
+    </div>
+  </div>
+
+  <!-- SLIDE-OVER SHOPPING CART DRAWER -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-label="Shopping Cart">
+    <div onclick="toggleCartDrawer(false)" class="absolute inset-0 bg-black/60 backdrop-blur-xs"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl flex flex-col">
+      <!-- Drawer Header -->
+      <div class="p-5 bg-brand-navy text-white flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <i class="fa-solid fa-bag-shopping text-brand-gold" aria-hidden="true"></i>
+          <h3 class="font-display text-xl font-bold uppercase">Your Shopping Cart</h3>
+        </div>
+        <button onclick="toggleCartDrawer(false)" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center cursor-pointer" aria-label="Close Cart">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <!-- Free Shipping Progress -->
+      <div class="px-5 py-3 bg-brand-gray border-b border-gray-200 text-xs">
+        <p id="shipping-progress-text" class="font-semibold text-brand-navy mb-1.5">Add $75.00 more for FREE standard shipping!</p>
+        <div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
+          <div id="shipping-progress-bar" class="h-full bg-brand-gold transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Cart Items List -->
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3">
+        <!-- Populated dynamically -->
+      </div>
+
+      <!-- Promo Code & Totals -->
+      <div class="p-5 border-t border-gray-200 bg-brand-gray space-y-4">
+        <div>
+          <label for="promo-input" class="block text-xs font-bold uppercase text-brand-navy mb-1">Promo Code</label>
+          <div class="flex gap-2">
+            <input type="text" id="promo-input" placeholder="Try RETRO20" class="flex-1 px-3.5 py-2 rounded-xl border border-gray-300 bg-white text-sm font-bold uppercase text-brand-navy">
+            <button onclick="applyPromoCode()" class="bg-brand-navy hover:bg-brand-navyLight text-white text-xs font-bold px-4 py-2 rounded-xl cursor-pointer">
+              Apply
+            </button>
+          </div>
+          <p id="promo-feedback" class="hidden text-xs font-semibold mt-1"></p>
+        </div>
+
+        <div class="space-y-1.5 text-sm border-t border-gray-200 pt-3">
+          <div class="flex justify-between text-gray-600">
+            <span>Subtotal</span>
+            <span id="cart-subtotal" class="font-semibold text-brand-black">$0.00</span>
+          </div>
+          <div id="discount-row" class="hidden justify-between text-green-700 font-semibold">
+            <span>Discount (RETRO20 — 20%)</span>
+            <span id="cart-discount">-$0.00</span>
+          </div>
+          <div class="flex justify-between text-gray-600">
+            <span>Standard Shipping</span>
+            <span id="cart-shipping" class="font-semibold text-brand-black">$0.00</span>
+          </div>
+          <div class="flex justify-between text-base font-bold text-brand-navy pt-2 border-t border-gray-300">
+            <span>Estimated Total</span>
+            <span id="cart-total">$0.00</span>
+          </div>
+        </div>
+
+        <button id="checkout-btn" onclick="openCheckoutModal()" disabled class="w-full bg-brand-gold disabled:opacity-50 hover:bg-brand-goldHover text-brand-navy font-bold py-3.5 rounded-xl shadow-md transition cursor-pointer">
+          Proceed to Checkout
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL (STRIPE SERVERLESS + DEMO FALLBACK) -->
+  <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-gray-200 relative">
+      <button onclick="closeCheckoutModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 text-brand-navy flex items-center justify-center cursor-pointer" aria-label="Close checkout">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+
+      <div id="checkout-form-view" class="space-y-5">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-navy bg-brand-gold/30 px-2.5 py-1 rounded-full">Secure Checkout</span>
+          <h3 id="checkout-title" class="font-display text-2xl font-bold text-brand-navy uppercase mt-2">Select Payment Provider</h3>
+          <p class="text-xs text-gray-500 mt-1">Encrypted 256-bit SSL checkout powered by Stripe.</p>
+        </div>
+
+        <div class="bg-brand-gray p-4 rounded-xl border border-gray-200 flex items-center justify-between">
+          <span class="text-sm font-bold text-brand-navy">Order Total Due</span>
+          <span id="checkout-modal-total" class="font-display text-2xl font-bold text-brand-navy">$0.00</span>
+        </div>
+
+        <div class="space-y-3">
+          <label class="flex items-center justify-between p-3.5 rounded-xl border-2 border-brand-navy bg-brand-gray/50 cursor-pointer">
+            <span class="flex items-center gap-3 font-bold text-sm text-brand-navy">
+              <input type="radio" name="payment-method" value="Stripe" checked class="accent-brand-navy">
+              <span>Credit / Debit Card (Stripe)</span>
+            </span>
+            <i class="fa-brands fa-stripe text-2xl text-indigo-600" aria-hidden="true"></i>
+          </label>
+
+          <label class="flex items-center justify-between p-3.5 rounded-xl border border-gray-300 hover:border-brand-navy cursor-pointer">
+            <span class="flex items-center gap-3 font-bold text-sm text-brand-navy">
+              <input type="radio" name="payment-method" value="PayPal" class="accent-brand-navy">
+              <span>PayPal Express Checkout</span>
+            </span>
+            <i class="fa-brands fa-paypal text-xl text-blue-700" aria-hidden="true"></i>
+          </label>
+        </div>
+
+        <button onclick="completeSimulatedOrder()" class="w-full bg-brand-navy hover:bg-brand-navyLight text-white font-bold py-3.5 rounded-xl shadow-md transition cursor-pointer">
+          <i class="fa-solid fa-lock mr-1.5 text-brand-gold" aria-hidden="true"></i> Place Secure Order
+        </button>
+      </div>
+
+      <div id="checkout-success-view" class="hidden text-center space-y-4 py-4">
+        <div class="w-14 h-14 rounded-full bg-green-100 text-green-700 flex items-center justify-center text-2xl mx-auto">
+          <i class="fa-solid fa-check" aria-hidden="true"></i>
+        </div>
+        <h3 class="font-display text-2xl font-bold text-brand-navy uppercase">Order Confirmed!</h3>
+        <p class="text-sm text-gray-600">Reference <strong id="demo-order-id" class="text-brand-navy">#RSJ-1001</strong>. Thank you for shopping with Retro Sports Jersey.</p>
+        <button onclick="resetAfterCheckout()" class="w-full bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold py-3 rounded-xl cursor-pointer">
+          Continue Shopping
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" role="status" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-brand-navy text-white border border-brand-gold px-5 py-3 rounded-xl shadow-xl text-sm font-semibold flex items-center gap-2.5">
+    <i class="fa-solid fa-circle-check text-brand-gold" aria-hidden="true"></i>
+    <span id="toast-message">Added to cart</span>
+  </div>
+
+  <!-- APPLICATION JAVASCRIPT -->
+  <script>
+    // =========================================================================
+    // SECURITY & PRODUCTION INTEGRATION CONFIGURATION
+    // =========================================================================
+    const STORE_CONFIG = {
+      checkoutEndpoint: "/api/create-checkout-session",
+      contactEndpoint: "",  // Optional: Add your Formspree / Web3Forms URL here
+      storageKey: "rsj_secure_cart_v1"
+    };
+
+    // Strict HTML Escaping to Prevent Cross-Site Scripting (XSS)
+    function escapeHTML(str) {
+      if (str === null || str === undefined) return "";
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    // Sanitize Custom Jersey Name (Alphanumeric, spaces, hyphens, periods only)
+    function sanitizeJerseyText(str) {
+      return String(str || "")
+        .toUpperCase()
+        .replace(/[^A-Z0-9\s\-\.]/g, "")
+        .trim()
+        .slice(0, 14);
+    }
+
+    // Color Palette Map for Jersey Kits
+    const COLOR_MAP = {
+      "Navy Blue": { fill: "#0B1830", stripe: "#D4AF37", collar: "#D4AF37", stroke: "#D4AF37", text: "#FFFFFF" },
+      "Championship Gold": { fill: "#D4AF37", stripe: "#0B1830", collar: "#0B1830", stroke: "#0B1830", text: "#0B1830" },
+      "Classic White": { fill: "#F8FAFC", stripe: "#0B1830", collar: "#0B1830", stroke: "#0B1830", text: "#0B1830" },
+      "Pitch Black": { fill: "#111827", stripe: "#D4AF37", collar: "#D4AF37", stroke: "#D4AF37", text: "#FFFFFF" },
+      "Haiti Royal & Crimson": { fill: "#00209F", stripe: "#D21034", collar: "#FFFFFF", stroke: "#D21034", text: "#FFFFFF" },
+      "Blaugrana Maroon & Blue": { fill: "#A50044", stripe: "#004D98", collar: "#EDBB00", stroke: "#EDBB00", text: "#FFFFFF" },
+      "Eagles Kelly & Midnight": { fill: "#004C54", stripe: "#A5ACAF", collar: "#FFFFFF", stroke: "#A5ACAF", text: "#FFFFFF" },
+      "Rossoneri Red & Black": { fill: "#FB090B", stripe: "#111111", collar: "#111111", stroke: "#111111", text: "#FFFFFF" },
+      "City Sky Blue & White": { fill: "#6CABDD", stripe: "#FFFFFF", collar: "#1C2C5B", stroke: "#1C2C5B", text: "#1C2C5B" }
+    };
+
+    // Product Catalog Data for Retro Sports Jersey
+    const PRODUCTS = [
+      {
+        id: 1,
+        name: "Kids’ Retro Soccer Jersey",
+        category: "kids",
+        price: 24.99,
+        badge: "Youth Best Seller",
+        description: "Lightweight breathable vintage mesh jersey tailored for young players and fans.",
+        colors: ["Navy Blue", "Championship Gold", "Classic White"],
+        defaultColor: "Navy Blue",
+        sizes: ["YS", "YM", "YL", "YXL"],
+        crest: "RSJ",
+        pattern: "sash",
+        defaultBackName: "JUNIOR",
+        defaultNumber: 9
+      },
+      {
+        id: 2,
+        name: "Adult Retro Stadium Jersey",
+        category: "classic",
+        price: 34.99,
+        badge: "Classic Fit",
+        description: "Timeless 1990s stadium silhouette with folded polo collar and ribbed cuffs.",
+        colors: ["Navy Blue", "Classic White", "Pitch Black", "Championship Gold"],
+        defaultColor: "Navy Blue",
+        sizes: ["S", "M", "L", "XL", "2XL", "3XL"],
+        crest: "1994",
+        pattern: "hoops",
+        defaultBackName: "CAPTAIN",
+        defaultNumber: 8
+      },
+      {
+        id: 3,
+        name: "Personalized Retro Jersey",
+        category: "classic",
+        price: 44.99,
+        badge: "Custom Name & #",
+        description: "Add any custom player name and squad number on our signature heritage kit.",
+        colors: ["Navy Blue", "Championship Gold", "Classic White", "Pitch Black"],
+        defaultColor: "Navy Blue",
+        sizes: ["YS", "YM", "YL", "S", "M", "L", "XL", "2XL"],
+        crest: "VIP",
+        pattern: "chestband",
+        defaultBackName: "LEGEND",
+        defaultNumber: 10
+      },
+      {
+        id: 4,
+        name: "Premium Gold-Trim Retro Jersey",
+        category: "classic",
+        price: 49.99,
+        badge: "Collector Grade",
+        description: "Heavyweight jacquard weave with metallic gold trim and embroidered crest.",
+        colors: ["Pitch Black", "Navy Blue", "Championship Gold"],
+        defaultColor: "Pitch Black",
+        sizes: ["S", "M", "L", "XL", "2XL"],
+        crest: "GOLD",
+        pattern: "stripes",
+        defaultBackName: "ELITE",
+        defaultNumber: 7
+      },
+      {
+        id: 5,
+        name: "Haiti 1974 Heritage Retro Jersey",
+        category: "teams",
+        price: 44.99,
+        badge: "National Heritage",
+        description: "Inspired by Haiti's historic 1974 world stage debut in royal blue and crimson trim.",
+        colors: ["Haiti Royal & Crimson", "Classic White"],
+        defaultColor: "Haiti Royal & Crimson",
+        sizes: ["S", "M", "L", "XL", "2XL"],
+        crest: "HTI",
+        pattern: "chestband",
+        defaultBackName: "HAITI",
+        defaultNumber: 10
+      },
+      {
+        id: 6,
+        name: "Barcelona 1999 Centenary Retro Jersey",
+        category: "teams",
+        price: 49.99,
+        badge: "1999 Throwback",
+        description: "Iconic half-and-half Blaugrana maroon and royal blue centenary throwback shirt.",
+        colors: ["Blaugrana Maroon & Blue", "Championship Gold"],
+        defaultColor: "Blaugrana Maroon & Blue",
+        sizes: ["S", "M", "L", "XL", "2XL"],
+        crest: "FCB",
+        pattern: "halves",
+        defaultBackName: "BARCA",
+        defaultNumber: 10
+      },
+      {
+        id: 7,
+        name: "Eagles 1990s Kelly & Midnight Throwback",
+        category: "teams",
+        price: 49.99,
+        badge: "Gridiron Retro",
+        description: "Classic Philadelphia throwback mesh jersey with shoulder yoke and sleeve stripes.",
+        colors: ["Eagles Kelly & Midnight", "Classic White"],
+        defaultColor: "Eagles Kelly & Midnight",
+        sizes: ["S", "M", "L", "XL", "2XL", "3XL"],
+        crest: "PHI",
+        pattern: "yoke",
+        defaultBackName: "EAGLES",
+        defaultNumber: 12
+      },
+      {
+        id: 8,
+        name: "AC Milan 1989 European Retro Jersey",
+        category: "teams",
+        price: 49.99,
+        badge: "San Siro Classic",
+        description: "Bold Rossoneri red and black vertical stripes with vintage folded collar.",
+        colors: ["Rossoneri Red & Black", "Classic White"],
+        defaultColor: "Rossoneri Red & Black",
+        sizes: ["S", "M", "L", "XL", "2XL"],
+        crest: "ACM",
+        pattern: "stripes",
+        defaultBackName: "MILANO",
+        defaultNumber: 9
+      },
+      {
+        id: 9,
+        name: "Man City 1999 Wembley Retro Jersey",
+        category: "teams",
+        price: 49.99,
+        badge: "Maine Road Era",
+        description: "Sky blue 1990s throwback jersey with navy collar piping and crisp white cuffs.",
+        colors: ["City Sky Blue & White", "Pitch Black"],
+        defaultColor: "City Sky Blue & White",
+        sizes: ["S", "M", "L", "XL", "2XL"],
+        crest: "MCI",
+        pattern: "hoops",
+        defaultBackName: "CITY",
+        defaultNumber: 8
+      }
+    ];
+
+    // Storefront State
+    let cart = [];
+    let promoApplied = false;
+    let activeFilter = "all";
+    let activeModalProductId = 3;
+    let currentLang = "EN";
+    const cardSelectedColors = {};
+    const cardSelectedSides = {};
+
+    // Persist & Restore Cart Safely
+    function persistCart() {
+      try {
+        localStorage.setItem(STORE_CONFIG.storageKey, JSON.stringify({ cart, promoApplied }));
+      } catch (e) {}
+    }
+
+    function restoreCart() {
+      try {
+        const raw = localStorage.getItem(STORE_CONFIG.storageKey);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed.cart)) {
+          cart = parsed.cart
+            .filter(item =>
+              PRODUCTS.some(p => p.id === item.id) &&
+              typeof item.quantity === "number" &&
+              item.quantity > 0 &&
+              item.quantity <= 25
+            )
+            .map(item => {
+              const trusted = PRODUCTS.find(p => p.id === item.id);
+              return {
+                id: trusted.id,
+                name: trusted.name,
+                price: trusted.price,
+                color: COLOR_MAP[item.color] ? item.color : trusted.defaultColor,
+                size: trusted.sizes.includes(item.size) ? item.size : trusted.sizes[0],
+                quantity: Math.floor(item.quantity),
+                customText: item.customText ? String(item.customText).slice(0, 24) : null
+              };
+            });
+        }
+        promoApplied = Boolean(parsed.promoApplied);
+        if (promoApplied) {
+          const input = document.getElementById("promo-input");
+          if (input) input.value = "RETRO20";
+        }
+      } catch (e) {
+        cart = [];
+      }
+    }
+
+    // Build Detailed Front & Back Jersey SVG Graphic
+    function buildRealisticJerseySVG(product, colorName, side = "front", customName = null, customNum = null) {
+      const scheme = COLOR_MAP[colorName] || COLOR_MAP["Navy Blue"];
+      const gradId = `shade-${product.id}-${side}`;
+      const backName = escapeHTML(sanitizeJerseyText(customName || product.defaultBackName || "PLAYER") || "PLAYER");
+      const safeNumInt = Math.min(99, Math.max(0, parseInt(customNum ?? product.defaultNumber ?? 10, 10) || 0));
+      const backNum = escapeHTML(String(safeNumInt));
+      const crestText = escapeHTML(product.crest || "RSJ");
+
+      let patternSVG = "";
+      if (product.pattern === "stripes") {
+        patternSVG = `
+          <rect x="74" y="28" width="14" height="168" fill="${scheme.stripe}" opacity="0.92"/>
+          <rect x="103" y="28" width="14" height="168" fill="${scheme.stripe}" opacity="0.92"/>
+          <rect x="132" y="28" width="14" height="168" fill="${scheme.stripe}" opacity="0.92"/>
+        `;
+      } else if (product.pattern === "halves") {
+        patternSVG = `
+          <rect x="110" y="26" width="88" height="172" fill="${scheme.stripe}" opacity="0.95"/>
+        `;
+      } else if (product.pattern === "chestband") {
+        patternSVG = `
+          <rect x="64" y="82" width="92" height="24" fill="${scheme.stripe}" opacity="0.95"/>
+        `;
+      } else if (product.pattern === "sash") {
+        patternSVG = `
+          <polygon points="66,34 86,34 154,166 154,192 134,192 66,60" fill="${scheme.stripe}" opacity="0.9"/>
+        `;
+      } else if (product.pattern === "yoke") {
+        patternSVG = `
+          <rect x="24" y="28" width="172" height="44" fill="${scheme.stripe}" opacity="0.35"/>
+          <rect x="30" y="72" width="22" height="6" fill="${scheme.stripe}" transform="rotate(-38 30 72)"/>
+          <rect x="168" y="60" width="22" height="6" fill="${scheme.stripe}" transform="rotate(38 168 60)"/>
+        `;
+      } else {
+        patternSVG = `
+          <rect x="64" y="96" width="92" height="10" fill="${scheme.stripe}" opacity="0.85"/>
+          <rect x="64" y="112" width="92" height="5" fill="${scheme.stripe}" opacity="0.65"/>
+        `;
+      }
+
+      const centerDetail = side === "front"
+        ? `
+          <circle cx="132" cy="70" r="13" fill="#FFFFFF" stroke="${scheme.collar}" stroke-width="2"/>
+          <text x="132" y="74" text-anchor="middle" fill="#0B1830" font-family="Oswald, sans-serif" font-weight="700" font-size="9">${crestText}</text>
+          <text x="110" y="138" text-anchor="middle" fill="${scheme.text}" font-family="Oswald, sans-serif" font-weight="700" font-size="15" letter-spacing="2" opacity="0.9">HERITAGE</text>
+        `
+        : `
+          <text x="110" y="76" text-anchor="middle" fill="${scheme.text}" font-family="Oswald, sans-serif" font-weight="700" font-size="14" letter-spacing="1.5">${backName}</text>
+          <text x="110" y="146" text-anchor="middle" fill="${scheme.text}" font-family="Oswald, sans-serif" font-weight="700" font-size="58">${backNum}</text>
+        `;
+
+      return `
+        <svg viewBox="0 0 220 215" class="w-48 h-48 drop-shadow-md select-none" role="img" aria-label="${escapeHTML(product.name)} (${escapeHTML(colorName)}) ${side} view">
+          <defs>
+            <clipPath id="clip-${product.id}-${side}">
+              <path d="M65,28 L155,28 L196,64 L174,94 L154,78 L154,195 L66,195 L66,78 L46,94 L24,64 Z" />
+            </clipPath>
+            <linearGradient id="${gradId}" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#000000" stop-opacity="0.16"/>
+              <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+              <stop offset="78%" stop-color="#000000" stop-opacity="0.04"/>
+              <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="url(#clip-${product.id}-${side})">
+            <rect x="20" y="24" width="180" height="175" fill="${scheme.fill}"/>
+            ${patternSVG}
+            <rect x="20" y="24" width="180" height="175" fill="url(#${gradId})"/>
+          </g>
+          <path d="M65,28 L155,28 L196,64 L174,94 L154,78 L154,195 L66,195 L66,78 L46,94 L24,64 Z" fill="none" stroke="${scheme.stroke}" stroke-width="2.5"/>
+          <!-- Folded Retro Collar -->
+          <path d="M84,28 L110,47 L136,28 L128,22 L110,36 L92,22 Z" fill="${scheme.collar}" stroke="#0B1830" stroke-width="1"/>
+          <!-- Sleeve Cuffs -->
+          <line x1="25" y1="65" x2="47" y2="93" stroke="${scheme.collar}" stroke-width="5"/>
+          <line x1="195" y1="65" x2="173" y2="93" stroke="${scheme.collar}" stroke-width="5"/>
+          ${centerDetail}
+        </svg>
+      `;
+    }
+
+    // Render Product Catalog Cards
+    function renderProducts() {
+      const grid = document.getElementById("product-grid");
+      const filtered = activeFilter === "all"
+        ? PRODUCTS
+        : PRODUCTS.filter(p => p.category === activeFilter);
+
+      grid.innerHTML = filtered.map(product => {
+        const selectedColor = cardSelectedColors[product.id] || product.defaultColor;
+        const selectedSide = cardSelectedSides[product.id] || "front";
+        const safeName = escapeHTML(product.name);
+        const safeDesc = escapeHTML(product.description);
+        const safeBadge = escapeHTML(product.badge);
+
+        const swatchesHTML = product.colors.map(color => {
+          const swatch = COLOR_MAP[color] || COLOR_MAP["Navy Blue"];
+          const isSelected = color === selectedColor;
+          return `
+            <button
+              type="button"
+              onclick="selectCardColor(${product.id}, '${escapeHTML(color)}')"
+              class="w-6 h-6 rounded-full border-2 ${isSelected ? "border-brand-navy scale-110 ring-2 ring-brand-gold" : "border-gray-300"} cursor-pointer transition"
+              style="background: linear-gradient(135deg, ${swatch.fill} 55%, ${swatch.stripe} 55%);"
+              title="${escapeHTML(color)}"
+              aria-label="Select color ${escapeHTML(color)}"
+            ></button>
+          `;
+        }).join("");
+
+        const sizeOptions = product.sizes.map(sz => `<option value="${sz}">${sz}</option>`).join("");
+
+        return `
+          <article class="jersey-card bg-white rounded-3xl border border-gray-200 overflow-hidden flex flex-col">
+            <!-- Jersey Visual Box -->
+            <div class="relative bg-gradient-to-b from-slate-100 to-slate-200 p-5 flex flex-col items-center justify-center min-h-[250px]">
+              <span class="absolute top-3.5 left-3.5 bg-brand-navy text-brand-gold text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                ${safeBadge}
+              </span>
+
+              <!-- Front / Back Switch -->
+              <div class="absolute top-3.5 right-3.5 bg-white/90 rounded-lg p-0.5 border border-gray-300 flex text-[11px] font-bold">
+                <button
+                  type="button"
+                  onclick="toggleCardSide(${product.id}, 'front')"
+                  class="px-2 py-1 rounded-md cursor-pointer ${selectedSide === "front" ? "bg-brand-navy text-white" : "text-brand-navy"}"
+                >Front</button>
+                <button
+                  type="button"
+                  onclick="toggleCardSide(${product.id}, 'back')"
+                  class="px-2 py-1 rounded-md cursor-pointer ${selectedSide === "back" ? "bg-brand-navy text-white" : "text-brand-navy"}"
+                >Back</button>
+              </div>
+
+              <div class="mt-4">
+                ${buildRealisticJerseySVG(product, selectedColor, selectedSide)}
+              </div>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+              <div>
+                <div class="flex items-start justify-between gap-2">
+                  <h3 class="font-display text-xl font-bold text-brand-navy uppercase leading-snug">${safeName}</h3>
+                  <span class="font-display text-xl font-bold text-brand-navy">$${product.price.toFixed(2)}</span>
+                </div>
+                <p class="text-xs sm:text-sm text-gray-600 mt-1.5 leading-relaxed">${safeDesc}</p>
+              </div>
+
+              <!-- Color Swatches & Size -->
+              <div class="space-y-3 pt-2 border-t border-gray-100">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold text-gray-500">Color: <strong class="text-brand-navy">${escapeHTML(selectedColor)}</strong></span>
+                  <div class="flex items-center gap-1.5">${swatchesHTML}</div>
+                </div>
+
+                <div class="flex items-center gap-2">
+                  <label for="size-select-${product.id}" class="sr-only">Size for ${safeName}</label>
+                  <select id="size-select-${product.id}" class="px-3 py-2.5 rounded-xl border border-gray-300 text-xs font-bold text-brand-navy bg-brand-gray">
+                    ${sizeOptions}
+                  </select>
+
+                  <button
+                    type="button"
+                    onclick="addProductToCart(${product.id})"
+                    class="flex-1 bg-brand-navy hover:bg-brand-navyLight text-white text-xs font-bold py-2.5 px-3 rounded-xl transition cursor-pointer"
+                  >
+                    Add to Cart
+                  </button>
+
+                  <button
+                    type="button"
+                    onclick="openPersonalizeModal(${product.id})"
+                    class="border border-brand-navy text-brand-navy hover:bg-brand-gold hover:border-brand-gold text-xs font-bold py-2.5 px-3 rounded-xl transition cursor-pointer"
+                    title="Customize Name & Number"
+                  >
+                    Customize
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function filterCatalog(category) {
+      activeFilter = category;
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        const isCurrent = btn.dataset.filter === category;
+        btn.className = isCurrent
+          ? "filter-btn bg-brand-navy text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl cursor-pointer transition"
+          : "filter-btn bg-white text-brand-navy border border-gray-300 hover:border-brand-navy font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl cursor-pointer transition";
+      });
+      renderProducts();
+    }
+
+    function selectCardColor(productId, colorName) {
+      cardSelectedColors[productId] = colorName;
+      renderProducts();
+    }
+
+    function toggleCardSide(productId, side) {
+      cardSelectedSides[productId] = side;
+      renderProducts();
+    }
+
+    // Add Standard Jersey to Cart
+    function addProductToCart(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      const color = cardSelectedColors[productId] || product.defaultColor;
+      const sizeEl = document.getElementById(`size-select-${productId}`);
+      const size = sizeEl ? sizeEl.value : product.sizes[0];
+
+      const existing = cart.find(item => item.id === product.id && item.color === color && item.size === size && !item.customText);
+      if (existing) {
+        existing.quantity += 1;
+      } else {
+        cart.push({
+          id: product.id,
+          name: product.name,
+          price: product.price,
+          color,
+          size,
+          quantity: 1,
+          customText: null
+        });
+      }
+
+      updateCartUI();
+      showToast(`Added ${product.name} (${size}) to cart`);
+    }
+
+    // Personalization Modal Controls
+    function openPersonalizeModal(productId) {
+      const product = PRODUCTS.find(p => p.id === productId) || PRODUCTS[2];
+      activeModalProductId = product.id;
+
+      document.getElementById("modal-title").textContent = `Personalize: ${product.name}`;
+      document.getElementById("modal-price-label").textContent = `$${product.price.toFixed(2)} • Custom Name & Number Included`;
+
+      const colorSelect = document.getElementById("modal-color");
+      colorSelect.innerHTML = product.colors.map(c => `<option value="${escapeHTML(c)}">${escapeHTML(c)}</option>`).join("");
+      colorSelect.value = cardSelectedColors[product.id] || product.defaultColor;
+
+      const sizeSelect = document.getElementById("modal-size");
+      sizeSelect.innerHTML = product.sizes.map(s => `<option value="${s}">${s}</option>`).join("");
+
+      document.getElementById("modal-custom-name").value = product.defaultBackName || "PLAYER";
+      document.getElementById("modal-custom-number").value = product.defaultNumber ?? 10;
+
+      updateModalPreview();
+      const modal = document.getElementById("personalize-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closePersonalizeModal() {
+      const modal = document.getElementById("personalize-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function updateModalPreview() {
+      const color = document.getElementById("modal-color").value;
+      const sanitized = sanitizeJerseyText(document.getElementById("modal-custom-name").value);
+      const nameVal = sanitized || "PLAYER";
+      const rawNum = parseInt(document.getElementById("modal-custom-number").value, 10);
+      const numVal = Number.isFinite(rawNum) ? Math.min(99, Math.max(0, rawNum)) : 10;
+      const scheme = COLOR_MAP[color] || COLOR_MAP["Navy Blue"];
+
+      const fillEl = document.getElementById("modal-jersey-fill");
+      fillEl.setAttribute("fill", scheme.fill);
+      fillEl.setAttribute("stroke", scheme.stroke);
+
+      const nameEl = document.getElementById("preview-name-text");
+      const numEl = document.getElementById("preview-num-text");
+      nameEl.textContent = nameVal;
+      numEl.textContent = numVal;
+      nameEl.setAttribute("fill", scheme.text);
+      numEl.setAttribute("fill", color === "Championship Gold" ? "#0B1830" : "#D4AF37");
+    }
+
+    function confirmCustomAddToCart() {
+      const product = PRODUCTS.find(p => p.id === activeModalProductId) || PRODUCTS[2];
+      const color = COLOR_MAP[document.getElementById("modal-color").value] ? document.getElementById("modal-color").value : product.defaultColor;
+      const size = product.sizes.includes(document.getElementById("modal-size").value) ? document.getElementById("modal-size").value : product.sizes[0];
+      const customName = sanitizeJerseyText(document.getElementById("modal-custom-name").value) || "PLAYER";
+      const rawNum = parseInt(document.getElementById("modal-custom-number").value, 10);
+      const customNum = Number.isFinite(rawNum) ? Math.min(99, Math.max(0, rawNum)) : 10;
+      const customLabel = `#${customNum} ${customName}`;
+
+      const existing = cart.find(item => item.id === product.id && item.color === color && item.size === size && item.customText === customLabel);
+      if (existing) {
+        existing.quantity += 1;
+      } else {
+        cart.push({
+          id: product.id,
+          name: product.name,
+          price: product.price,
+          color,
+          size,
+          quantity: 1,
+          customText: customLabel
+        });
+      }
+
+      updateCartUI();
+      closePersonalizeModal();
+      toggleCartDrawer(true);
+      showToast(`Added custom jersey (${customLabel})`);
+    }
+
+    // Cart Drawer & Financial Calculations
+    function toggleCartDrawer(open) {
+      const drawer = document.getElementById("cart-drawer");
+      if (open) {
+        drawer.classList.remove("hidden");
+      } else {
+        drawer.classList.add("hidden");
+      }
+    }
+
+    function updateCartQuantity(index, delta) {
+      if (!cart[index]) return;
+      cart[index].quantity += delta;
+      if (cart[index].quantity <= 0) {
+        cart.splice(index, 1);
+      }
+      updateCartUI();
+    }
+
+    function removeCartItem(index) {
+      cart.splice(index, 1);
+      updateCartUI();
+    }
+
+    function applyPromoCode() {
+      const input = document.getElementById("promo-input");
+      const feedback = document.getElementById("promo-feedback");
+      const code = input.value.trim().toUpperCase();
+
+      feedback.classList.remove("hidden", "text-green-700", "text-red-600");
+      if (code === "RETRO20") {
+        promoApplied = true;
+        feedback.textContent = "Code RETRO20 applied! 20% off your order.";
+        feedback.classList.add("text-green-700");
+      } else {
+        promoApplied = false;
+        feedback.textContent = "Invalid promo code. Use RETRO20 for 20% off.";
+        feedback.classList.add("text-red-600");
+      }
+      updateCartUI();
+    }
+
+    function applyPromoAndOpenCart() {
+      document.getElementById("promo-input").value = "RETRO20";
+      applyPromoCode();
+      toggleCartDrawer(true);
+    }
+
+    function copyPromoCode() {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText("RETRO20").catch(() => {});
+      }
+      showToast("Promo code RETRO20 copied!");
+    }
+
+    function updateCartUI() {
+      const badge = document.getElementById("cart-badge");
+      const container = document.getElementById("cart-items-container");
+      const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+      badge.textContent = totalItems;
+
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-12 space-y-3">
+            <i class="fa-solid fa-shirt text-4xl text-gray-300" aria-hidden="true"></i>
+            <p class="font-bold text-brand-navy">Your cart is currently empty</p>
+            <p class="text-xs text-gray-500">Explore our retro jerseys and apply code RETRO20 for 20% off.</p>
+          </div>
+        `;
+      } else {
+        container.innerHTML = cart.map((item, idx) => {
+          const itemScheme = COLOR_MAP[item.color] || COLOR_MAP["Navy Blue"];
+          const safeName = escapeHTML(item.name);
+          const safeColor = escapeHTML(item.color);
+          const safeSize = escapeHTML(item.size);
+          const safeCustom = item.customText ? escapeHTML(item.customText) : null;
+          return `
+            <div class="bg-brand-gray p-3.5 rounded-xl border border-gray-200 flex items-center justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <span
+                  class="w-7 h-7 rounded-lg border border-gray-300 shrink-0 mt-0.5"
+                  style="background: linear-gradient(135deg, ${itemScheme.fill} 55%, ${itemScheme.stripe} 55%);"
+                  title="${safeColor}"
+                ></span>
+                <div class="space-y-0.5">
+                  <h4 class="font-bold text-sm text-brand-navy">${safeName}</h4>
+                  <p class="text-xs text-gray-600 font-medium">${safeColor} • Size ${safeSize}</p>
+                  ${safeCustom ? `<p class="text-xs font-semibold text-amber-800">Custom: ${safeCustom}</p>` : ""}
+                  <p class="text-xs font-bold text-brand-navy pt-1">$${(item.price * item.quantity).toFixed(2)}</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <button onclick="updateCartQuantity(${idx}, -1)" class="w-7 h-7 rounded-lg bg-white border border-gray-300 text-brand-navy font-bold cursor-pointer" aria-label="Decrease quantity">-</button>
+                <span class="text-xs font-bold w-5 text-center">${item.quantity}</span>
+                <button onclick="updateCartQuantity(${idx}, 1)" class="w-7 h-7 rounded-lg bg-white border border-gray-300 text-brand-navy font-bold cursor-pointer" aria-label="Increase quantity">+</button>
+                <button onclick="removeCartItem(${idx})" class="ml-1 text-gray-400 hover:text-red-600 cursor-pointer" aria-label="Remove item">
+                  <i class="fa-solid fa-trash-can text-xs" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      persistCart();
+
+      // Re-anchor prices against trusted catalog
+      const subtotal = cart.reduce((sum, item) => {
+        const trusted = PRODUCTS.find(p => p.id === item.id);
+        return sum + (trusted ? trusted.price : item.price) * item.quantity;
+      }, 0);
+
+      const discount = promoApplied ? subtotal * 0.20 : 0;
+      const afterDiscount = Math.max(0, subtotal - discount);
+      const shipping = afterDiscount === 0 ? 0 : (afterDiscount >= 75 ? 0 : 6.99);
+      const total = afterDiscount + shipping;
+
+      document.getElementById("cart-subtotal").textContent = `$${subtotal.toFixed(2)}`;
+      const discountRow = document.getElementById("discount-row");
+      if (promoApplied && subtotal > 0) {
+        discountRow.classList.remove("hidden");
+        discountRow.classList.add("flex");
+        document.getElementById("cart-discount").textContent = `-$${discount.toFixed(2)}`;
+      } else {
+        discountRow.classList.add("hidden");
+        discountRow.classList.remove("flex");
+      }
+
+      document.getElementById("cart-shipping").textContent = afterDiscount >= 75 && afterDiscount > 0 ? "FREE" : `$${shipping.toFixed(2)}`;
+      document.getElementById("cart-total").textContent = `$${total.toFixed(2)}`;
+      document.getElementById("checkout-modal-total").textContent = `$${total.toFixed(2)}`;
+      document.getElementById("checkout-btn").disabled = cart.length === 0;
+
+      // Free Shipping Bar ($75 threshold)
+      const progressText = document.getElementById("shipping-progress-text");
+      const progressBar = document.getElementById("shipping-progress-bar");
+      if (afterDiscount >= 75) {
+        progressText.textContent = "You unlocked FREE standard shipping!";
+        progressBar.style.width = "100%";
+      } else {
+        const remaining = (75 - afterDiscount).toFixed(2);
+        progressText.textContent = `Add $${remaining} more for FREE standard shipping!`;
+        progressBar.style.width = `${Math.min(100, (afterDiscount / 75) * 100)}%`;
+      }
+    }
+
+    // Checkout Modal Flow
+    function openCheckoutModal() {
+      toggleCartDrawer(false);
+      document.getElementById("checkout-form-view").classList.remove("hidden");
+      document.getElementById("checkout-success-view").classList.add("hidden");
+      const modal = document.getElementById("checkout-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeCheckoutModal() {
+      const modal = document.getElementById("checkout-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    async function completeSimulatedOrder() {
+      const selectedMethod = document.querySelector('input[name="payment-method"]:checked')?.value || "Stripe";
+      const secureOrderPayload = {
+        items: cart.map(item => ({
+          productId: item.id,
+          color: item.color,
+          size: item.size,
+          quantity: item.quantity,
+          customText: item.customText
+        })),
+        promoCode: promoApplied ? "RETRO20" : null,
+        paymentProvider: selectedMethod
+      };
+
+      if (STORE_CONFIG.checkoutEndpoint) {
+        try {
+          const res = await fetch(STORE_CONFIG.checkoutEndpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(secureOrderPayload)
+          });
+          const data = await res.json();
+          if (data.checkoutUrl) {
+            window.location.href = data.checkoutUrl;
+            return;
+          }
+        } catch (err) {
+          showToast("Unable to reach payment server. Please try again.");
+          return;
+        }
+      }
+
+      const randomOrder = Math.floor(1000 + Math.random() * 9000);
+      document.getElementById("demo-order-id").textContent = `#RSJ-${randomOrder}`;
+      document.getElementById("checkout-form-view").classList.add("hidden");
+      document.getElementById("checkout-success-view").classList.remove("hidden");
+    }
+
+    function resetAfterCheckout() {
+      cart = [];
+      promoApplied = false;
+      persistCart();
+      document.getElementById("promo-input").value = "";
+      document.getElementById("promo-feedback").classList.add("hidden");
+      updateCartUI();
+      closeCheckoutModal();
+    }
+
+    // Legal Modals
+    function openLegalModal(type) {
+      const modal = document.getElementById("legal-modal");
+      const title = document.getElementById("legal-modal-title");
+      const body = document.getElementById("legal-modal-body");
+
+      if (type === "privacy") {
+        title.textContent = "Privacy Policy";
+        body.innerHTML = `
+          <p><strong>1. Information We Collect:</strong> Retro Sports Jersey collects only the information necessary to fulfill your custom apparel order or respond to your inquiry.</p>
+          <p><strong>2. Payment Security (PCI-DSS):</strong> We never store raw credit card numbers on our servers. Live transactions are processed via PCI-compliant providers (Stripe or PayPal).</p>
+          <p><strong>3. Data Protection:</strong> Customer records are transmitted over HTTPS and are never sold to third parties.</p>
+        `;
+      } else {
+        title.textContent = "Terms of Service";
+        body.innerHTML = `
+          <p><strong>1. Custom & Personalized Jerseys:</strong> Personalized jerseys printed with custom names and numbers are made to order. Please verify spelling and size before checkout.</p>
+          <p><strong>2. Pricing & Promotions:</strong> Promo code <strong>RETRO20</strong> applies a 20% discount to eligible orders. Free standard shipping applies when the post-discount subtotal reaches $75.00 or more.</p>
+          <p><strong>3. Intellectual Property:</strong> All original Retro Sports Jersey designs and branding are protected by copyright.</p>
+        `;
+      }
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeLegalModal() {
+      const modal = document.getElementById("legal-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    // Anti-Spam Captcha & Validated Contact Form
+    let captchaExpected = 9;
+    let lastContactSubmitTime = 0;
+
+    function refreshCaptcha() {
+      const a = Math.floor(2 + Math.random() * 8);
+      const b = Math.floor(2 + Math.random() * 8);
+      captchaExpected = a + b;
+      const qEl = document.getElementById("captcha-question");
+      if (qEl) qEl.textContent = `${a} + ${b}`;
+    }
+
+    async function handleContactSubmit(e) {
+      e.preventDefault();
+      if (document.getElementById("contact-website")?.value) {
+        document.getElementById("contact-form").reset();
+        return;
+      }
+
+      const now = Date.now();
+      if (now - lastContactSubmitTime < 10000) {
+        showToast("Please wait a few seconds before sending another message.");
+        return;
+      }
+
+      const name = document.getElementById("contact-name").value.trim();
+      const email = document.getElementById("contact-email").value.trim();
+      const message = document.getElementById("contact-message").value.trim();
+      const captchaAns = parseInt(document.getElementById("contact-captcha").value, 10);
+
+      let valid = true;
+      document.getElementById("err-name").classList.toggle("hidden", name.length > 0);
+      if (!name) valid = false;
+
+      const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      document.getElementById("err-email").classList.toggle("hidden", emailValid);
+      if (!emailValid) valid = false;
+
+      document.getElementById("err-message").classList.toggle("hidden", message.length >= 10);
+      if (message.length < 10) valid = false;
+
+      const captchaValid = captchaAns === captchaExpected;
+      document.getElementById("err-captcha").classList.toggle("hidden", captchaValid);
+      if (!captchaValid) valid = false;
+
+      if (valid) {
+        lastContactSubmitTime = now;
+        if (STORE_CONFIG.contactEndpoint) {
+          try {
+            await fetch(STORE_CONFIG.contactEndpoint, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                name: escapeHTML(name),
+                email: escapeHTML(email),
+                topic: escapeHTML(document.getElementById("contact-topic").value),
+                message: escapeHTML(message)
+              })
+            });
+          } catch (err) {
+            showToast("Network error sending message. Please try again.");
+            return;
+          }
+        }
+        document.getElementById("contact-success").classList.remove("hidden");
+        document.getElementById("contact-form").reset();
+        refreshCaptcha();
+      }
+    }
+
+    // Bilingual EN / ES Toggle
+    function toggleLanguage() {
+      currentLang = currentLang === "EN" ? "ES" : "EN";
+      const isES = currentLang === "ES";
+      document.getElementById("hero-kicker").textContent = isES
+        ? "Camisetas Retro Icónicas y Personalizadas"
+        : "Iconic Throwback Kits & Custom Jerseys";
+      document.getElementById("hero-title").innerHTML = isES
+        ? 'Viste Tu Pasión. <span class="text-brand-gold block">Juega Con Historia.</span>'
+        : 'Wear Your Passion. <span class="text-brand-gold block">Play With Heritage.</span>';
+      showToast(isES ? "Idioma cambiado a Español" : "Language switched to English");
+    }
+
+    // Toast Notification
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toast-message").textContent = msg;
+      toast.classList.remove("hidden");
+      clearTimeout(window.toastTimer);
+      window.toastTimer = setTimeout(() => {
+        toast.classList.add("hidden");
+      }, 3200);
+    }
+
+    // Initialize Storefront on Load
+    window.addEventListener("DOMContentLoaded", () => {
+      restoreCart();
+      refreshCaptcha();
+      renderProducts();
+      updateCartUI();
+
+      const heroPreview = document.getElementById("hero-jersey-preview");
+      const heroProduct = PRODUCTS.find(p => p.id === 3);
+      if (heroPreview && heroProduct) {
+        heroPreview.innerHTML = buildRealisticJerseySVG(heroProduct, "Navy Blue", "front");
+      }
+    });
+  </script>
+</body>
+</html>
